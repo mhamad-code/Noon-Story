@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T21:48:56.888Z",
+  "generated": "2026-11-29T02:42:44.229Z",
   "user": "mhamad-code",
   "apps": [
     {
@@ -15,12 +15,12 @@
           "name": "Agent-2.5.0.apk",
           "url": "https://github.com/mhamad-code/agent/releases/download/v2.5.0/Agent-2.5.0.apk",
           "size": 10907941,
-          "dl": 0
+          "dl": 2
         }
       ],
       "notes": "Agent 2.5.0\n\n- First run setup: notifications, battery, Linux profile, work folder\n- Files and an editor: tabs, highlighting, find and replace, auto save, agent changes shown\n- Browser with a local preview server, console and network panel, and browser tools for the agent\n- Background dev servers with live logs and a foreground service\n- Linux environment profiles with a checked download\n\nAPK SHA-256: `158785ff92e52d37fbc10b2eb76670c5082b10ac873c0d9648489c0105e5c596` (10907941 bytes)\n",
       "updated": "2026-11-28T21:45:31Z",
-      "dl": 0,
+      "dl": 2,
       "size": 10907941,
       "license": "",
       "stars": 0,
@@ -38,7 +38,7 @@
               "name": "Agent-2.5.0.apk",
               "url": "https://github.com/mhamad-code/agent/releases/download/v2.5.0/Agent-2.5.0.apk",
               "size": 10907941,
-              "dl": 0
+              "dl": 2
             }
           ]
         }
@@ -242,12 +242,12 @@
   ],
   "repos": [
     {
-      "name": "agent",
+      "name": "developer-hub-storage",
       "description": null,
-      "language": "Kotlin",
+      "language": "HTML",
       "stargazers_count": 0,
-      "pushed_at": "2026-11-28T21:48:18Z",
-      "html_url": "https://github.com/mhamad-code/agent",
+      "pushed_at": "2026-11-29T00:01:20Z",
+      "html_url": "https://github.com/mhamad-code/developer-hub-storage",
       "fork": false
     },
     {
@@ -255,17 +255,17 @@
       "description": null,
       "language": "JavaScript",
       "stargazers_count": 0,
-      "pushed_at": "2026-11-28T14:23:14Z",
+      "pushed_at": "2026-11-28T21:48:57Z",
       "html_url": "https://github.com/mhamad-code/Noon-Story",
       "fork": false
     },
     {
-      "name": "developer-hub-storage",
+      "name": "agent",
       "description": null,
-      "language": "HTML",
+      "language": "Kotlin",
       "stargazers_count": 0,
-      "pushed_at": "2026-11-28T00:01:19Z",
-      "html_url": "https://github.com/mhamad-code/developer-hub-storage",
+      "pushed_at": "2026-11-28T21:48:18Z",
+      "html_url": "https://github.com/mhamad-code/agent",
       "fork": false
     },
     {

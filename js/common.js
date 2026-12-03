@@ -3,6 +3,7 @@
    1. Config      2. Helpers     3. GitHub API
    4. Apps        5. Data        6. UI pieces
    7. Page layout (header and footer)
+   8. Themes (sun / forest)
    ========================================================== */
 
 
@@ -372,11 +373,8 @@ async function findApp(repoName, key = "") {
 /* ---------- 6. UI pieces ---------- */
 
 function icon(app, size) {
-  const gradients = [
-    "linear-gradient(135deg,#FFB23E,#ff8f5a)",
-    "linear-gradient(135deg,#B892FF,#8fa8ff)",
-    "linear-gradient(135deg,#5EEAD4,#a5f3c2)"
-  ];
+  /* The three gradients are defined per theme in css/style.css (--g1, --g2, --g3). */
+  const gradients = ["var(--g1)", "var(--g2)", "var(--g3)"];
   const seed = [...app.repo].reduce((sum, c) => sum + c.charCodeAt(0), 0);
 
   const image = app.icon
@@ -425,6 +423,10 @@ const SPRITE = `
   <symbol id="star" viewBox="0 0 24 24">
     <path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.7 5.8 21l1.2-6.8-5-4.9 6.9-1z"/>
   </symbol>
+  <symbol id="theme" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/>
+  </symbol>
   <symbol id="back" viewBox="0 0 24 24">
     <path d="M19 12H5M11 18l-6-6 6-6"/>
   </symbol>
@@ -441,10 +443,15 @@ const HEADER = `
       <a href="index.html" data-p="store">Store</a>
       <a href="repos.html" data-p="repos">Repositories</a>
     </div>
+    <div class="actions">
+    <button class="btn btn-glass glass sm icon-btn" id="themeBtn" type="button">
+      ${svgIcon("theme")}
+    </button>
     <a class="btn btn-glass glass sm" href="https://github.com/${USER}" rel="noopener" aria-label="${USER} on GitHub">
       ${svgIcon("gh")}
       <span class="gname">${USER}</span>
     </a>
+    </div>
   </nav>
 </header>`;
 
@@ -478,3 +485,40 @@ if (currentPage) {
     link.classList.add("on");
   }
 }
+
+
+/* ---------- 8. Themes (sun / forest) ---------- */
+
+/* The saved theme is applied early by a tiny script in each page's <head>,
+   so the page does not flash. This part only wires the button. */
+const THEME_KEY = "noon-theme";
+const THEMES = { sun: "Sunny", forest: "Forest" };
+
+function getTheme() {
+  return document.documentElement.dataset.theme === "forest" ? "forest" : "sun";
+}
+
+function applyTheme(name, save) {
+  document.documentElement.dataset.theme = name;
+
+  if (save) {
+    try {
+      localStorage.setItem(THEME_KEY, name);
+    } catch {
+      /* storage blocked: the theme just will not be remembered */
+    }
+  }
+
+  const next = name === "forest" ? "sun" : "forest";
+  const button = $("#themeBtn");
+  if (button) {
+    const label = `Switch to the ${THEMES[next]} theme`;
+    button.setAttribute("aria-label", label);
+    button.title = label;
+  }
+}
+
+applyTheme(getTheme(), false);
+$("#themeBtn").addEventListener("click", () => {
+  applyTheme(getTheme() === "forest" ? "sun" : "forest", true);
+});

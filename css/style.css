@@ -8,6 +8,7 @@
 
 /* ---------- 1. Variables ---------- */
 
+/* Theme 1: "sun" (default). Theme 2: "forest" (set with data-theme on <html>). */
 :root {
   --c1: #FFB23E;
   --c2: #B892FF;
@@ -16,7 +17,91 @@
   --ink: #221533;
   --cream: #FFF9F0;
   --muted: #6b5a85;
+  --text2: #4a3a63;
+  --text3: #3d2f55;
+  --on-accent: #1B1230;
+  --hover: #8b5cf6;
+  --ring: #B892FF;
+  --divider: rgba(27, 18, 48, .12);
+  --tag-bg: rgba(27, 18, 48, .07);
+
+  --bg:
+    radial-gradient(60vmax 50vmax at 85% -10%, rgba(255, 178, 62, .5), transparent 60%),
+    radial-gradient(55vmax 45vmax at -10% 45%, rgba(184, 146, 255, .42), transparent 60%),
+    radial-gradient(50vmax 40vmax at 95% 100%, rgba(94, 234, 212, .42), transparent 60%),
+    var(--cream);
+
+  --glass-bg: linear-gradient(135deg, rgba(255, 255, 255, .65), rgba(255, 255, 255, .24));
+  --glass-border: rgba(255, 255, 255, .78);
+  --glass-shadow:
+    0 18px 50px -18px rgba(27, 18, 48, .28),
+    inset 0 1px 0 rgba(255, 255, 255, .9),
+    inset 0 -8px 20px rgba(184, 146, 255, .12);
+  --glass-hover: rgba(255, 255, 255, .88);
+
+  --btn-bg: linear-gradient(135deg, var(--c1), #ff8f5a);
+  --btn-shadow: 0 10px 30px -8px rgba(255, 178, 62, .9), inset 0 1px 0 rgba(255, 255, 255, .7);
+  --btn-shadow-hover: 0 16px 40px -8px rgba(255, 178, 62, 1);
+  --hl: linear-gradient(135deg, var(--c1), #ff7a8a 45%, var(--c2));
+
+  --card-hover: 0 28px 60px -20px rgba(184, 146, 255, .6), 0 0 0 1px #fff, inset 0 1px 0 #fff;
+  --ic-shadow: 0 10px 24px -10px rgba(27, 18, 48, .45), inset 0 1px 0 rgba(255, 255, 255, .7);
+  --shot-border: rgba(255, 255, 255, .9);
+  --shot-bg: #fff;
+
+  --g1: linear-gradient(135deg, #FFB23E, #ff8f5a);
+  --g2: linear-gradient(135deg, #B892FF, #8fa8ff);
+  --g3: linear-gradient(135deg, #5EEAD4, #a5f3c2);
+
   color-scheme: light;
+}
+
+/* Forest palette: #051F20 #0B2B26 #163832 #235347 #8EB69B #DAF1DE */
+html[data-theme="forest"] {
+  --c1: #DAF1DE;
+  --c2: #8EB69B;
+  --c3: #235347;
+  --deep: #DAF1DE;
+  --ink: #DAF1DE;
+  --cream: #051F20;
+  --muted: #8EB69B;
+  --text2: #A9CBB3;
+  --text3: #C4DFCB;
+  --on-accent: #051F20;
+  --hover: #8EB69B;
+  --ring: #8EB69B;
+  --divider: rgba(142, 182, 155, .22);
+  --tag-bg: rgba(218, 241, 222, .1);
+
+  --bg:
+    radial-gradient(60vmax 50vmax at 12% -12%, rgba(218, 241, 222, .24), transparent 60%),
+    radial-gradient(55vmax 45vmax at 105% 40%, rgba(35, 83, 71, .6), transparent 60%),
+    radial-gradient(50vmax 40vmax at 0% 105%, rgba(22, 56, 50, .95), transparent 60%),
+    var(--cream);
+
+  --glass-bg: linear-gradient(135deg, rgba(35, 83, 71, .55), rgba(11, 43, 38, .5));
+  --glass-border: rgba(142, 182, 155, .28);
+  --glass-shadow:
+    0 18px 50px -18px rgba(0, 0, 0, .65),
+    inset 0 1px 0 rgba(218, 241, 222, .18),
+    inset 0 -8px 20px rgba(142, 182, 155, .06);
+  --glass-hover: rgba(142, 182, 155, .24);
+
+  --btn-bg: linear-gradient(135deg, #DAF1DE, #8EB69B);
+  --btn-shadow: 0 10px 30px -8px rgba(142, 182, 155, .55), inset 0 1px 0 rgba(255, 255, 255, .7);
+  --btn-shadow-hover: 0 16px 40px -8px rgba(142, 182, 155, .8);
+  --hl: linear-gradient(135deg, #DAF1DE, #8EB69B);
+
+  --card-hover: 0 28px 60px -20px rgba(0, 0, 0, .75), 0 0 0 1px rgba(142, 182, 155, .55), inset 0 1px 0 rgba(218, 241, 222, .25);
+  --ic-shadow: 0 10px 24px -10px rgba(0, 0, 0, .65), inset 0 1px 0 rgba(218, 241, 222, .4);
+  --shot-border: rgba(142, 182, 155, .35);
+  --shot-bg: #0B2B26;
+
+  --g1: linear-gradient(135deg, #DAF1DE, #8EB69B);
+  --g2: linear-gradient(135deg, #8EB69B, #235347);
+  --g3: linear-gradient(135deg, #235347, #163832);
+
+  color-scheme: dark;
 }
 
 
@@ -37,11 +122,7 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   line-height: 1.55;
   color: var(--ink);
-  background:
-    radial-gradient(60vmax 50vmax at 85% -10%, rgba(255, 178, 62, .5), transparent 60%),
-    radial-gradient(55vmax 45vmax at -10% 45%, rgba(184, 146, 255, .42), transparent 60%),
-    radial-gradient(50vmax 40vmax at 95% 100%, rgba(94, 234, 212, .42), transparent 60%),
-    var(--cream);
+  background: var(--bg);
   background-attachment: fixed;
 }
 
@@ -87,14 +168,11 @@ input:focus-visible {
 /* ---------- 3. Glass ---------- */
 
 .glass {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .65), rgba(255, 255, 255, .24));
+  background: var(--glass-bg);
   backdrop-filter: blur(22px) saturate(160%);
   -webkit-backdrop-filter: blur(22px) saturate(160%);
-  border: 1px solid rgba(255, 255, 255, .78);
-  box-shadow:
-    0 18px 50px -18px rgba(27, 18, 48, .28),
-    inset 0 1px 0 rgba(255, 255, 255, .9),
-    inset 0 -8px 20px rgba(184, 146, 255, .12);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
 }
 
 .note {
@@ -152,6 +230,7 @@ header.nav nav {
   display: grid;
   place-items: center;
   border-radius: 50%;
+  color: var(--on-accent);
   background: linear-gradient(135deg, var(--c1), var(--c2));
 }
 
@@ -170,7 +249,19 @@ header.nav nav {
 
 .links a:hover,
 .links a.on {
-  color: #8b5cf6;
+  color: var(--hover);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+}
+
+.icon-btn {
+  width: 2.4rem;
+  height: 2.4rem;
+  padding: 0;
 }
 
 @media (max-width: 800px) {
@@ -217,19 +308,18 @@ header.nav nav {
 }
 
 .btn-sun {
-  background: linear-gradient(135deg, var(--c1), #ff8f5a);
-  box-shadow:
-    0 10px 30px -8px rgba(255, 178, 62, .9),
-    inset 0 1px 0 rgba(255, 255, 255, .7);
+  color: var(--on-accent);
+  background: var(--btn-bg);
+  box-shadow: var(--btn-shadow);
 }
 
 .btn-sun:hover {
   transform: translateY(-2px);
-  box-shadow: 0 16px 40px -8px rgba(255, 178, 62, 1);
+  box-shadow: var(--btn-shadow-hover);
 }
 
 .btn-glass:hover {
-  background: rgba(255, 255, 255, .88);
+  background: var(--glass-hover);
   transform: translateY(-2px);
 }
 
@@ -244,7 +334,7 @@ header.nav nav {
   gap: .3rem;
   padding: .2rem .65rem;
   border-radius: 999px;
-  background: rgba(27, 18, 48, .07);
+  background: var(--tag-bg);
   font-size: .75rem;
   font-weight: 600;
 }
@@ -257,7 +347,7 @@ header.nav nav {
 }
 
 .back:hover {
-  background: rgba(255, 255, 255, .9);
+  background: var(--glass-hover);
 }
 
 
@@ -276,11 +366,11 @@ header.nav nav {
 .hero p {
   max-width: 46ch;
   margin: .9rem 0 1.5rem;
-  color: #4a3a63;
+  color: var(--text2);
 }
 
 .hl {
-  background: linear-gradient(135deg, var(--c1), #ff7a8a 45%, var(--c2));
+  background: var(--hl);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -311,7 +401,7 @@ header.nav nav {
 
 .search:focus-within {
   box-shadow:
-    0 0 0 3px var(--c2),
+    0 0 0 3px var(--ring),
     0 18px 50px -18px rgba(27, 18, 48, .28);
 }
 
@@ -371,10 +461,7 @@ header.nav nav {
 
 .card:hover {
   transform: translateY(-6px);
-  box-shadow:
-    0 28px 60px -20px rgba(184, 146, 255, .6),
-    0 0 0 1px #fff,
-    inset 0 1px 0 #fff;
+  box-shadow: var(--card-hover);
 }
 
 .card b {
@@ -400,15 +487,13 @@ header.nav nav {
   overflow: hidden;
   border-radius: 24%;
   background: var(--g);
-  box-shadow:
-    0 10px 24px -10px rgba(27, 18, 48, .45),
-    inset 0 1px 0 rgba(255, 255, 255, .7);
+  box-shadow: var(--ic-shadow);
 }
 
 .ic b {
   font-size: calc(var(--s, 76px) * .45);
   font-weight: 900;
-  color: var(--deep);
+  color: var(--on-accent);
 }
 
 .ic img {
@@ -443,7 +528,7 @@ header.nav nav {
 }
 
 .top .by:hover {
-  color: #8b5cf6;
+  color: var(--hover);
 }
 
 .stats {
@@ -459,7 +544,7 @@ header.nav nav {
   min-width: 110px;
   padding: 0 .8rem;
   text-align: center;
-  border-right: 1px solid rgba(27, 18, 48, .12);
+  border-right: 1px solid var(--divider);
 }
 
 .stats div:last-child {
@@ -494,9 +579,9 @@ header.nav nav {
   display: block;
   width: auto;
   height: min(420px, 62vw);
-  border: 1px solid rgba(255, 255, 255, .9);
+  border: 1px solid var(--shot-border);
   border-radius: 1.4rem;
-  background: #fff;
+  background: var(--shot-bg);
   box-shadow: 0 18px 40px -18px rgba(27, 18, 48, .45);
   transition: all .3s;
 }
@@ -579,7 +664,7 @@ dd {
 
 .legal p,
 .legal li {
-  color: #3d2f55;
+  color: var(--text3);
 }
 
 .legal .panel {
@@ -618,7 +703,7 @@ footer a {
 }
 
 footer a:hover {
-  color: #8b5cf6;
+  color: var(--hover);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -644,7 +729,7 @@ footer a:hover {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  border-bottom: 1px solid rgba(27, 18, 48, .1);
+  border-bottom: 1px solid var(--divider);
 }
 
 .ver:last-child {

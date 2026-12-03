@@ -5,15 +5,23 @@
   in the releases, and saves the result so the website does not need to call
   the GitHub API for each visitor.
 
+  It also downloads each app icon into data/icons/ and points "icon" in
+  apps.json to that local file, so the site does not depend on GitHub for
+  icons. If an icon cannot be downloaded, the old local copy is kept (or the
+  remote link, when there is no copy yet).
+
   Run locally:   GITHUB_TOKEN=xxxx node scripts/build-apps-json.mjs
   Needs Node 20 or newer. The logic mirrors js/common.js (section 4).
 */
 
-import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { readFile, writeFile, mkdir, readdir, unlink } from "node:fs/promises";
+import { createHash } from "node:crypto";
 
 const USER = "mhamad-code";
 const API = "https://api.github.com";
 const OUTPUT = "data/apps.json";
+const ICON_DIR = "data/icons";
+const MAX_ICON_BYTES = 2 * 1024 * 1024;
 const TOKEN = process.env.GITHUB_TOKEN;
 
 
@@ -231,9 +239,115 @@ async function enrich(app) {
 }
 
 
+/* ---------- Icons saved in the repository ---------- */
+
+function slug(text) {
+  return text.toLowerCase().replace(/[^a-z0-9._-]+/g, "-").replace(/^-+|-+$/g, "") || "app";
+}
+
+function iconExt(contentType, url) {
+  const types = {
+    "image/png": "png",
+    "image/jpeg": "jpg",
+    "image/webp": "webp",
+    "image/gif": "gif",
+    "image/svg+xml": "svg"
+  };
+  const type = (contentType || "").split(";")[0].trim().toLowerCase();
+  if (types[type]) {
+    return types[type];
+  }
+
+  const m = url.split("?")[0].match(/\.(png|jpe?g|webp|gif|svg)$/i);
+  return m ? m[1].toLowerCase().replace("jpeg", "jpg") : "png";
+}
+
+function appId(app) {
+  return app.repo + "|" + app.key;
+}
+
+/* Downloads app.icon into data/icons/ and replaces it with the local path. */
+async function saveIcon(app, oldIcons) {
+  if (!app.icon) {
+    return;
+  }
+
+  try {
+    const res = await fetch(app.icon, { headers: { "User-Agent": "noon-store-updater" } });
+    const type = res.headers.get("content-type") || "";
+
+    if (!res.ok) {
+      throw new Error(`HTTP ${res.status}`);
+    }
+    if (/text\/html/i.test(type)) {
+      throw new Error("not an image");
+    }
+
+    const bytes = Buffer.from(await res.arrayBuffer());
+    if (!bytes.length || bytes.length > MAX_ICON_BYTES) {
+      throw new Error(`bad size (${bytes.length} bytes)`);
+    }
+
+    const file = `${slug(app.repo + (app.key ? "-" + app.key : ""))}.${iconExt(type, app.icon)}`;
+    const path = `${ICON_DIR}/${file}`;
+
+    let current = null;
+    try {
+      current = await readFile(path);
+    } catch {
+      current = null;
+    }
+    if (!current || !current.equals(bytes)) {
+      await writeFile(path, bytes);
+    }
+
+    // The short hash in the link makes browsers load the new image when it changes.
+    const hash = createHash("sha1").update(bytes).digest("hex").slice(0, 8);
+    app.icon = `${path}?v=${hash}`;
+  } catch (error) {
+    console.warn(`Icon not saved for ${app.repo}: ${error.message}`);
+    const kept = oldIcons.get(appId(app));
+    if (kept) {
+      app.icon = kept;
+    }
+  }
+}
+
+/* Removes icon files that no app uses any more. */
+async function cleanIcons(apps) {
+  const used = new Set(
+    apps
+      .map((a) => a.icon)
+      .filter((i) => i.startsWith(ICON_DIR + "/"))
+      .map((i) => i.slice(ICON_DIR.length + 1).split("?")[0])
+  );
+
+  for (const file of await readdir(ICON_DIR)) {
+    if (!used.has(file)) {
+      await unlink(`${ICON_DIR}/${file}`);
+      console.log(`Removed unused icon ${file}`);
+    }
+  }
+}
+
+
 /* ---------- Main ---------- */
 
 async function main() {
+  let previous = null;
+  try {
+    previous = JSON.parse(await readFile(OUTPUT, "utf8"));
+  } catch {
+    previous = null;
+  }
+
+  // Local icons from the last run, used when a download fails.
+  const oldIcons = new Map(
+    ((previous && previous.apps) || [])
+      .filter((a) => (a.icon || "").startsWith(ICON_DIR + "/"))
+      .map((a) => [appId(a), a.icon])
+  );
+
   const allRepos = (await gh(`/users/${USER}/repos?per_page=100&sort=pushed`)) || [];
   const repos = allRepos.filter((r) => !r.fork);
 
@@ -248,6 +362,10 @@ async function main() {
     .flat()
     .sort((a, b) => new Date(b.updated) - new Date(a.updated));
 
+  await mkdir(ICON_DIR, { recursive: true });
+  await Promise.all(apps.map((app) => saveIcon(app, oldIcons)));
+  await cleanIcons(apps);
+
   const repoList = allRepos.map((r) => ({
     name: r.name,
     description: r.description,
@@ -259,13 +377,6 @@ async function main() {
   }));
 
   // Do not rewrite the file (and create a new commit) when nothing changed.
-  let previous = null;
-  try {
-    previous = JSON.parse(await readFile(OUTPUT, "utf8"));
-  } catch {
-    previous = null;
-  }
-
   const same =
     previous &&
     JSON.stringify(previous.apps) === JSON.stringify(apps) &&

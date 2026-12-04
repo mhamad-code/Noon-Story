@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T17:50:01.314Z",
+  "generated": "2026-12-04T08:12:29.156Z",
   "user": "mhamad-code",
   "apps": [
     {
@@ -15,12 +15,12 @@
           "name": "Agent-2.5.1.apk",
           "url": "https://github.com/mhamad-code/agent/releases/download/v2.5.1/Agent-2.5.1.apk",
           "size": 10975037,
-          "dl": 4
+          "dl": 6
         }
       ],
       "notes": "Agent 2.5.1\n\n- First run setup: notifications, battery, Linux profile, work folder\n- Files and an editor: tabs, highlighting, find and replace, auto save, agent changes shown\n- Browser with a local preview server, console and network panel, and browser tools for the agent\n- Background dev servers with live logs and a foreground service\n- Linux environment profiles with a checked download\n\nAPK SHA-256: `3da5b29bea9479c2283d802b0fe66c69d1d44dfbec4fd4fd6aff6bb9bed06284` (10975037 bytes)\n",
       "updated": "2026-11-29T20:52:16Z",
-      "dl": 4,
+      "dl": 6,
       "size": 10975037,
       "license": "",
       "stars": 0,
@@ -38,7 +38,7 @@
               "name": "Agent-2.5.1.apk",
               "url": "https://github.com/mhamad-code/agent/releases/download/v2.5.1/Agent-2.5.1.apk",
               "size": 10975037,
-              "dl": 4
+              "dl": 6
             }
           ]
         },
@@ -256,21 +256,21 @@
   ],
   "repos": [
     {
-      "name": "Noon-Story",
-      "description": null,
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "pushed_at": "2026-12-03T17:49:48Z",
-      "html_url": "https://github.com/mhamad-code/Noon-Story",
-      "fork": false
-    },
-    {
       "name": "Freecode",
       "description": null,
       "language": "TypeScript",
       "stargazers_count": 0,
-      "pushed_at": "2026-12-03T07:48:53Z",
+      "pushed_at": "2026-12-04T00:43:57Z",
       "html_url": "https://github.com/mhamad-code/Freecode",
+      "fork": false
+    },
+    {
+      "name": "Noon-Story",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "pushed_at": "2026-12-03T23:57:59Z",
+      "html_url": "https://github.com/mhamad-code/Noon-Story",
       "fork": false
     },
     {

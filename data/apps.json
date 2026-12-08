@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T00:53:22.176Z",
+  "generated": "2026-12-08T11:25:05.356Z",
   "user": "mhamad-code",
   "apps": [
     {
@@ -188,30 +188,30 @@
           "name": "app-arm64-v8a-release.apk",
           "url": "https://github.com/mhamad-code/Nexora/releases/download/latest/app-arm64-v8a-release.apk",
           "size": 36370625,
-          "dl": 0
+          "dl": 1
         },
         {
           "name": "app-armeabi-v7a-release.apk",
           "url": "https://github.com/mhamad-code/Nexora/releases/download/latest/app-armeabi-v7a-release.apk",
           "size": 30920659,
-          "dl": 4
+          "dl": 5
         },
         {
           "name": "app-universal-release.apk",
           "url": "https://github.com/mhamad-code/Nexora/releases/download/latest/app-universal-release.apk",
           "size": 50335018,
-          "dl": 0
+          "dl": 1
         },
         {
           "name": "app-x86_64-release.apk",
           "url": "https://github.com/mhamad-code/Nexora/releases/download/latest/app-x86_64-release.apk",
           "size": 37040548,
-          "dl": 0
+          "dl": 1
         }
       ],
       "notes": "Automated build (commit `69c0a4497d9a3f2d76356e7b8bdaa5e0fef56167`)\n\n> Based on RikkaHub (AGPL-3.0).\n",
       "updated": "2026-10-15T21:06:47Z",
-      "dl": 4,
+      "dl": 8,
       "size": 36370625,
       "license": "AGPL-3.0",
       "stars": 0,
@@ -229,25 +229,25 @@
               "name": "app-arm64-v8a-release.apk",
               "url": "https://github.com/mhamad-code/Nexora/releases/download/latest/app-arm64-v8a-release.apk",
               "size": 36370625,
-              "dl": 0
+              "dl": 1
             },
             {
               "name": "app-armeabi-v7a-release.apk",
               "url": "https://github.com/mhamad-code/Nexora/releases/download/latest/app-armeabi-v7a-release.apk",
               "size": 30920659,
-              "dl": 4
+              "dl": 5
             },
             {
               "name": "app-universal-release.apk",
               "url": "https://github.com/mhamad-code/Nexora/releases/download/latest/app-universal-release.apk",
               "size": 50335018,
-              "dl": 0
+              "dl": 1
             },
             {
               "name": "app-x86_64-release.apk",
               "url": "https://github.com/mhamad-code/Nexora/releases/download/latest/app-x86_64-release.apk",
               "size": 37040548,
-              "dl": 0
+              "dl": 1
             }
           ]
         }
@@ -260,7 +260,7 @@
       "description": null,
       "language": "JavaScript",
       "stargazers_count": 0,
-      "pushed_at": "2026-12-07T11:49:55Z",
+      "pushed_at": "2026-12-08T00:53:23Z",
       "html_url": "https://github.com/mhamad-code/Noon-Story",
       "fork": false
     },

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T12:14:04.280Z",
+  "generated": "2026-12-22T19:29:43.290Z",
   "user": "mhamad-code",
   "apps": [
     {
@@ -188,7 +188,7 @@
           "name": "app-arm64-v8a-release.apk",
           "url": "https://github.com/mhamad-code/Nexora/releases/download/latest/app-arm64-v8a-release.apk",
           "size": 36370625,
-          "dl": 1
+          "dl": 2
         },
         {
           "name": "app-armeabi-v7a-release.apk",
@@ -211,7 +211,7 @@
       ],
       "notes": "Automated build (commit `69c0a4497d9a3f2d76356e7b8bdaa5e0fef56167`)\n\n> Based on RikkaHub (AGPL-3.0).\n",
       "updated": "2026-10-15T21:06:47Z",
-      "dl": 8,
+      "dl": 9,
       "size": 36370625,
       "license": "AGPL-3.0",
       "stars": 0,
@@ -229,7 +229,7 @@
               "name": "app-arm64-v8a-release.apk",
               "url": "https://github.com/mhamad-code/Nexora/releases/download/latest/app-arm64-v8a-release.apk",
               "size": 36370625,
-              "dl": 1
+              "dl": 2
             },
             {
               "name": "app-armeabi-v7a-release.apk",
@@ -256,22 +256,31 @@
   ],
   "repos": [
     {
-      "name": "astra-mobile-apps",
-      "description": "Three Expo apps and interactive web demos from the GPT-6.3 Astra video. Explore Mallow, Oakory and Stillwave.",
-      "language": null,
+      "name": "mhamad-code.github.io",
+      "description": "My personal portfolio",
+      "language": "JavaScript",
       "stargazers_count": 0,
-      "pushed_at": "2026-12-22T12:03:26Z",
-      "html_url": "https://github.com/mhamad-code/astra-mobile-apps",
-      "fork": true
+      "pushed_at": "2026-12-22T13:14:51Z",
+      "html_url": "https://github.com/mhamad-code/mhamad-code.github.io",
+      "fork": false
     },
     {
       "name": "Noon-Story",
       "description": null,
       "language": "JavaScript",
       "stargazers_count": 0,
-      "pushed_at": "2026-12-22T04:35:22Z",
+      "pushed_at": "2026-12-22T12:14:05Z",
       "html_url": "https://github.com/mhamad-code/Noon-Story",
       "fork": false
+    },
+    {
+      "name": "astra-mobile-apps",
+      "description": "Three Expo apps and interactive web demos from the GPT-6.3 Astra video. Explore Mallow, Oakory and Stillwave.",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "pushed_at": "2026-12-22T12:03:26Z",
+      "html_url": "https://github.com/mhamad-code/astra-mobile-apps",
+      "fork": true
     },
     {
       "name": "developer-hub-storage",
@@ -442,15 +451,6 @@
       "stargazers_count": 0,
       "pushed_at": "2026-11-14T14:28:30Z",
       "html_url": "https://github.com/mhamad-code/hamra",
-      "fork": false
-    },
-    {
-      "name": "mhamad-code.github.io",
-      "description": "My personal portfolio",
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "pushed_at": "2026-11-14T13:36:56Z",
-      "html_url": "https://github.com/mhamad-code/mhamad-code.github.io",
       "fork": false
     },
     {

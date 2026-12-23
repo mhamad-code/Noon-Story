@@ -1,7 +1,91 @@
 {
-  "generated": "2026-12-22T23:55:18.052Z",
+  "generated": "2026-12-23T03:49:04.877Z",
   "user": "mhamad-code",
   "apps": [
+    {
+      "repo": "Glasmio-Music",
+      "key": "glasmiomusic-beta-1",
+      "name": "Glasmiomusic Beta 1",
+      "desc": "",
+      "icon": "",
+      "branch": "main",
+      "shots": [],
+      "apk": [
+        {
+          "name": "GlasmioMusic-1.1.1-beta.1.apk",
+          "url": "https://github.com/mhamad-code/Glasmio-Music/releases/download/v1.1.1-beta.1/GlasmioMusic-1.1.1-beta.1.apk",
+          "size": 86668039,
+          "dl": 4
+        }
+      ],
+      "notes": "**Channel:** Beta\n**Version code:** 101011\n\n### Install\n1. Download `GlasmioMusic-1.1.1-beta.1.apk`.\n2. Open the file and allow installs from your browser or file manager if Android asks.\n3. Install over the previous version. The APK is signed with the same key, so your data stays intact.\n\n> Beta builds may contain bugs. Switch to the Stable channel in Update Center for daily use.\n\n\n**Full Changelog**: https://github.com/mhamad-code/Glasmio-Music/commits/v1.1.1-beta.1",
+      "updated": "2026-12-23T00:51:17Z",
+      "dl": 4,
+      "size": 86668039,
+      "license": "Apache-2.0",
+      "stars": 0,
+      "url": "https://github.com/mhamad-code/Glasmio-Music",
+      "lang": "Kotlin",
+      "ver": "Glasmio Music 1.1.1-beta.1 (Beta)",
+      "history": [
+        {
+          "tag": "v1.1.1-beta.1",
+          "name": "Glasmio Music 1.1.1-beta.1 (Beta)",
+          "date": "2026-12-23T00:51:17Z",
+          "notes": "**Channel:** Beta\n**Version code:** 101011\n\n### Install\n1. Download `GlasmioMusic-1.1.1-beta.1.apk`.\n2. Open the file and allow installs from your browser or file manager if Android asks.\n3. Install over the previous version. The APK is signed with the same key, so your data stays intact.\n\n> Beta builds may contain bugs. Switch to the Stable channel in Update Center for daily use.\n\n\n**Full Changelog**: https://github.com/mhamad-code/Glasmio-Music/commits/v1.1.1-beta.1",
+          "files": [
+            {
+              "name": "GlasmioMusic-1.1.1-beta.1.apk",
+              "url": "https://github.com/mhamad-code/Glasmio-Music/releases/download/v1.1.1-beta.1/GlasmioMusic-1.1.1-beta.1.apk",
+              "size": 86668039,
+              "dl": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "Glasmio-Music",
+      "key": "glasmiomusic",
+      "name": "Glasmiomusic",
+      "desc": "",
+      "icon": "",
+      "branch": "main",
+      "shots": [],
+      "apk": [
+        {
+          "name": "GlasmioMusic-1.1.0.apk",
+          "url": "https://github.com/mhamad-code/Glasmio-Music/releases/download/v1.1.0/GlasmioMusic-1.1.0.apk",
+          "size": 86668035,
+          "dl": 4
+        }
+      ],
+      "notes": "**Channel:** Stable\n**Version code:** 101009\n\n### Install\n1. Download `GlasmioMusic-1.1.0.apk`.\n2. Open the file and allow installs from your browser or file manager if Android asks.\n3. Install over the previous version. The APK is signed with the same key, so your data stays intact.\n\n\n\n\n**Full Changelog**: https://github.com/mhamad-code/Glasmio-Music/commits/v1.1.0",
+      "updated": "2026-12-23T00:49:38Z",
+      "dl": 4,
+      "size": 86668035,
+      "license": "Apache-2.0",
+      "stars": 0,
+      "url": "https://github.com/mhamad-code/Glasmio-Music",
+      "lang": "Kotlin",
+      "ver": "Glasmio Music 1.1.0 (Stable)",
+      "history": [
+        {
+          "tag": "v1.1.0",
+          "name": "Glasmio Music 1.1.0 (Stable)",
+          "date": "2026-12-23T00:49:38Z",
+          "notes": "**Channel:** Stable\n**Version code:** 101009\n\n### Install\n1. Download `GlasmioMusic-1.1.0.apk`.\n2. Open the file and allow installs from your browser or file manager if Android asks.\n3. Install over the previous version. The APK is signed with the same key, so your data stays intact.\n\n\n\n\n**Full Changelog**: https://github.com/mhamad-code/Glasmio-Music/commits/v1.1.0",
+          "files": [
+            {
+              "name": "GlasmioMusic-1.1.0.apk",
+              "url": "https://github.com/mhamad-code/Glasmio-Music/releases/download/v1.1.0/GlasmioMusic-1.1.0.apk",
+              "size": 86668035,
+              "dl": 4
+            }
+          ]
+        }
+      ]
+    },
     {
       "repo": "agent",
       "key": "",
@@ -256,6 +340,33 @@
   ],
   "repos": [
     {
+      "name": "Glasmio-Music",
+      "description": "Glasmio Music — local Android music player with Liquid Glass design, sectioned settings, GitHub update center, Remote Config and 3D landing page.",
+      "language": "Kotlin",
+      "stargazers_count": 0,
+      "pushed_at": "2026-12-23T00:45:44Z",
+      "html_url": "https://github.com/mhamad-code/Glasmio-Music",
+      "fork": false
+    },
+    {
+      "name": "developer-hub-storage",
+      "description": null,
+      "language": "HTML",
+      "stargazers_count": 0,
+      "pushed_at": "2026-12-23T00:01:40Z",
+      "html_url": "https://github.com/mhamad-code/developer-hub-storage",
+      "fork": false
+    },
+    {
+      "name": "Noon-Story",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "pushed_at": "2026-12-22T23:55:19Z",
+      "html_url": "https://github.com/mhamad-code/Noon-Story",
+      "fork": false
+    },
+    {
       "name": "Mm",
       "description": null,
       "language": "Kotlin",
@@ -274,30 +385,12 @@
       "fork": true
     },
     {
-      "name": "Noon-Story",
-      "description": null,
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "pushed_at": "2026-12-22T19:29:44Z",
-      "html_url": "https://github.com/mhamad-code/Noon-Story",
-      "fork": false
-    },
-    {
       "name": "mhamad-code.github.io",
       "description": "My personal portfolio",
       "language": "JavaScript",
       "stargazers_count": 0,
       "pushed_at": "2026-12-22T13:14:51Z",
       "html_url": "https://github.com/mhamad-code/mhamad-code.github.io",
-      "fork": false
-    },
-    {
-      "name": "developer-hub-storage",
-      "description": null,
-      "language": "HTML",
-      "stargazers_count": 0,
-      "pushed_at": "2026-12-22T00:01:37Z",
-      "html_url": "https://github.com/mhamad-code/developer-hub-storage",
       "fork": false
     },
     {

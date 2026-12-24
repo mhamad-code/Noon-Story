@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T09:43:19.975Z",
+  "generated": "2026-12-24T16:54:13.934Z",
   "user": "mhamad-code",
   "apps": [
     {
@@ -71,12 +71,12 @@
           "name": "GlasmioMusic-1.1.0.apk",
           "url": "https://github.com/mhamad-code/Glasmio-Music/releases/download/v1.1.0/GlasmioMusic-1.1.0.apk",
           "size": 86668035,
-          "dl": 6
+          "dl": 7
         }
       ],
       "notes": "**Channel:** Stable\n**Version code:** 101009\n\n### Install\n1. Download `GlasmioMusic-1.1.0.apk`.\n2. Open the file and allow installs from your browser or file manager if Android asks.\n3. Install over the previous version. The APK is signed with the same key, so your data stays intact.\n\n\n\n\n**Full Changelog**: https://github.com/mhamad-code/Glasmio-Music/commits/v1.1.0",
       "updated": "2026-12-23T00:49:38Z",
-      "dl": 6,
+      "dl": 7,
       "size": 86668035,
       "license": "Apache-2.0",
       "stars": 0,
@@ -94,7 +94,7 @@
               "name": "GlasmioMusic-1.1.0.apk",
               "url": "https://github.com/mhamad-code/Glasmio-Music/releases/download/v1.1.0/GlasmioMusic-1.1.0.apk",
               "size": 86668035,
-              "dl": 6
+              "dl": 7
             }
           ]
         }
@@ -354,11 +354,20 @@
   ],
   "repos": [
     {
+      "name": "Motiva",
+      "description": "Motiva - AI video & image creation app (Kotlin, Jetpack Compose, Glasmio)",
+      "language": null,
+      "stargazers_count": 0,
+      "pushed_at": "2026-12-24T16:10:49Z",
+      "html_url": "https://github.com/mhamad-code/Motiva",
+      "fork": false
+    },
+    {
       "name": "Noon-Story",
       "description": null,
       "language": "JavaScript",
       "stargazers_count": 0,
-      "pushed_at": "2026-12-24T02:57:21Z",
+      "pushed_at": "2026-12-24T09:43:20Z",
       "html_url": "https://github.com/mhamad-code/Noon-Story",
       "fork": false
     },

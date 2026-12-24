@@ -1,7 +1,49 @@
 {
-  "generated": "2026-12-24T16:54:13.934Z",
+  "generated": "2026-12-24T21:42:41.559Z",
   "user": "mhamad-code",
   "apps": [
+    {
+      "repo": "Motiva",
+      "key": "",
+      "name": "Motiva",
+      "desc": "Motiva - AI video & image creation app (Kotlin, Jetpack Compose, Glasmio)",
+      "icon": "data/icons/motiva.png?v=8ae7c4cb",
+      "branch": "main",
+      "shots": [],
+      "apk": [
+        {
+          "name": "app-debug.apk",
+          "url": "https://github.com/mhamad-code/Motiva/releases/download/latest/app-debug.apk",
+          "size": 165408937,
+          "dl": 1
+        }
+      ],
+      "notes": "Automatic debug APK build from main (245677128b041077685236ab0314dfb1af67a317). Download the APK below and install it on Android 13+.",
+      "updated": "2026-12-24T18:36:30Z",
+      "dl": 1,
+      "size": 165408937,
+      "license": "",
+      "stars": 0,
+      "url": "https://github.com/mhamad-code/Motiva",
+      "lang": "Kotlin",
+      "ver": "Motiva latest build",
+      "history": [
+        {
+          "tag": "latest",
+          "name": "Motiva latest build",
+          "date": "2026-12-24T18:36:30Z",
+          "notes": "Automatic debug APK build from main (245677128b041077685236ab0314dfb1af67a317). Download the APK below and install it on Android 13+.",
+          "files": [
+            {
+              "name": "app-debug.apk",
+              "url": "https://github.com/mhamad-code/Motiva/releases/download/latest/app-debug.apk",
+              "size": 165408937,
+              "dl": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "repo": "Glasmio-Music",
       "key": "glasmiomusic-beta-1",
@@ -356,9 +398,9 @@
     {
       "name": "Motiva",
       "description": "Motiva - AI video & image creation app (Kotlin, Jetpack Compose, Glasmio)",
-      "language": null,
+      "language": "Kotlin",
       "stargazers_count": 0,
-      "pushed_at": "2026-12-24T16:10:49Z",
+      "pushed_at": "2026-12-24T18:36:30Z",
       "html_url": "https://github.com/mhamad-code/Motiva",
       "fork": false
     },
@@ -367,7 +409,7 @@
       "description": null,
       "language": "JavaScript",
       "stargazers_count": 0,
-      "pushed_at": "2026-12-24T09:43:20Z",
+      "pushed_at": "2026-12-24T16:54:15Z",
       "html_url": "https://github.com/mhamad-code/Noon-Story",
       "fork": false
     },
